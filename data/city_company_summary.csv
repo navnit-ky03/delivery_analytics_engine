@@ -1,0 +1,97 @@
+Company,City,Avg_Delivery_Min,Total_Orders,Total_Revenue
+Amazon Now,Amritsar,18.4,9458,5221131
+Amazon Now,Bengluru,19.4,9336,5302816
+Amazon Now,Chennai,18.3,9366,5088638
+Amazon Now,Delhi,8.2,8955,5298413
+Amazon Now,Gurgaon,18.4,9341,6366646
+Amazon Now,Haridwar,30.6,8643,3638000
+Amazon Now,Hyderabad,18.4,9257,5044666
+Amazon Now,Jaipur,23.5,9186,4013611
+Amazon Now,Kolkata,18.4,9339,5112879
+Amazon Now,Mumbai,20.4,9191,5355052
+Amazon Now,Noida,18.3,9347,6278153
+Amazon Now,Pune,18.3,9341,5123164
+Big Basket,Amritsar,17.3,9325,5312279
+Big Basket,Bengluru,18.4,9198,5409826
+Big Basket,Chennai,17.3,9374,5326321
+Big Basket,Delhi,7.3,7315,4409074
+Big Basket,Gurgaon,17.3,9466,6555453
+Big Basket,Haridwar,29.6,8731,3864238
+Big Basket,Hyderabad,17.3,9654,5454320
+Big Basket,Jaipur,22.5,9213,4263512
+Big Basket,Kolkata,17.3,9444,5302884
+Big Basket,Mumbai,19.4,9381,5598275
+Big Basket,Noida,17.3,9370,6394489
+Big Basket,Pune,17.4,9433,5340989
+Blinkit,Amritsar,14.3,9694,5861461
+Blinkit,Bengluru,15.3,9661,5997465
+Blinkit,Chennai,14.2,9639,5779814
+Blinkit,Delhi,5.0,3989,2547536
+Blinkit,Gurgaon,14.3,9852,7217759
+Blinkit,Haridwar,26.5,8832,4135456
+Blinkit,Hyderabad,14.2,9568,5777314
+Blinkit,Jaipur,19.4,9405,4593560
+Blinkit,Kolkata,14.2,9757,5853822
+Blinkit,Mumbai,16.3,9574,6016122
+Blinkit,Noida,14.3,9548,6937746
+Blinkit,Pune,14.3,9672,5790389
+Dunzo,Amritsar,13.2,9814,5219731
+Dunzo,Bengluru,14.3,9638,5366956
+Dunzo,Chennai,13.2,9646,5105034
+Dunzo,Delhi,5.0,3994,2318657
+Dunzo,Gurgaon,13.2,9638,6417237
+Dunzo,Haridwar,25.5,9019,3672371
+Dunzo,Hyderabad,13.2,9817,5200608
+Dunzo,Jaipur,18.4,9415,3964494
+Dunzo,Kolkata,13.2,9831,5221086
+Dunzo,Mumbai,15.3,9642,5388798
+Dunzo,Noida,13.2,9532,6199697
+Dunzo,Pune,13.2,9465,4986951
+Flipkart Minutes,Amritsar,16.4,9565,5313919
+Flipkart Minutes,Bengluru,17.3,9426,5401727
+Flipkart Minutes,Chennai,16.3,9496,5278077
+Flipkart Minutes,Delhi,6.3,6028,3568155
+Flipkart Minutes,Gurgaon,16.3,9482,6565214
+Flipkart Minutes,Haridwar,28.7,8934,3777022
+Flipkart Minutes,Hyderabad,16.3,9599,5331640
+Flipkart Minutes,Jaipur,21.5,9151,4051779
+Flipkart Minutes,Kolkata,16.3,9538,5241703
+Flipkart Minutes,Mumbai,18.4,9374,5524821
+Flipkart Minutes,Noida,16.3,9595,6495910
+Flipkart Minutes,Pune,16.3,9512,5225481
+Jio Mart,Amritsar,22.5,9176,4380077
+Jio Mart,Bengluru,23.4,9057,4494073
+Jio Mart,Chennai,22.5,9115,4359410
+Jio Mart,Delhi,12.2,9718,5055915
+Jio Mart,Gurgaon,22.4,9183,5599593
+Jio Mart,Haridwar,34.8,8577,2992786
+Jio Mart,Hyderabad,22.5,9246,4291180
+Jio Mart,Jaipur,27.6,8878,3210821
+Jio Mart,Kolkata,22.5,9091,4269179
+Jio Mart,Mumbai,24.5,9060,4538688
+Jio Mart,Noida,22.5,9048,5399530
+Jio Mart,Pune,22.5,9065,4263294
+Swiggy Instamart,Amritsar,15.3,9626,6121916
+Swiggy Instamart,Bengluru,16.3,9485,6205993
+Swiggy Instamart,Chennai,15.3,9475,5975506
+Swiggy Instamart,Delhi,5.3,4516,3033065
+Swiggy Instamart,Gurgaon,15.2,9591,7387106
+Swiggy Instamart,Haridwar,27.6,8855,4546908
+Swiggy Instamart,Hyderabad,15.3,9729,6214474
+Swiggy Instamart,Jaipur,20.4,9076,4790185
+Swiggy Instamart,Kolkata,15.3,9697,6193708
+Swiggy Instamart,Mumbai,17.4,9367,6191002
+Swiggy Instamart,Noida,15.3,9642,7318867
+Swiggy Instamart,Pune,15.3,9528,6021648
+Zepto,Amritsar,8.2,8892,5200008
+Zepto,Bengluru,9.2,9876,5984806
+Zepto,Chennai,8.2,8945,5199151
+Zepto,Delhi,5.0,3972,2518622
+Zepto,Gurgaon,8.2,8842,6298139
+Zepto,Haridwar,20.4,9280,4200991
+Zepto,Hyderabad,8.2,8986,5217978
+Zepto,Jaipur,13.2,9523,4544147
+Zepto,Kolkata,8.2,8908,5240482
+Zepto,Mumbai,10.2,9848,6037538
+Zepto,Noida,8.2,9129,6415096
+Zepto,Pune,8.2,8914,5194374
